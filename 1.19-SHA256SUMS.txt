@@ -1,0 +1,2 @@
+e22a6e33b3b0c45d5ba54e16184eb36b00a0129d3a808e0395ee17b6cb1f5de8  minihud-tempofork-fabric-1.19-0.23.0-tempo.1.jar
+0e328f9d503fdc95f45abe9fcc2ec9c35f1df0a50dc24c2c962646d4f02b7634  tempofork-1.19-sources.zip
