@@ -324,10 +324,15 @@ public class RenderHandler implements IRenderer
                 this.addLine("Date formatting failed - Invalid date format string?");
             }
         }
-        else if (type == InfoToggle.TIME_HOURS) {
+        else if (type == InfoToggle.TIME_HOURS)
+        {
+            this.addLine(fi.dy.masa.minihud.Hours.format(world.getTime()));
+        }
+        else if (type == InfoToggle.TIME_WORLD)
+        {
+            long current = world.getTimeOfDay();
             long total = world.getTime();
-            double hours = total / 72000.0;  // Use double for more precision
-            this.addLine(String.format("Hours: %.3f", hours));  // %.2f specifies two decimal places
+            this.addLine(String.format("World time: %5d - total: %d", current, total));
         }
         else if (type == InfoToggle.TIME_WORLD_FORMATTED)
         {

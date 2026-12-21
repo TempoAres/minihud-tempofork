@@ -58,8 +58,9 @@ public enum InfoToggle implements IConfigInteger, IHotkeyTogglable
     TIME_DAY_MODULO         ("infoTimeDayModulo",           false, 35, "", "Show a modulo of the current day time.\nSee Generic configs for the divisor."),
     TIME_REAL               ("infoTimeIRL",                 true,   1, "", "Show the current real time formatted according to dateFormatReal"),
     TIME_TOTAL_MODULO       ("infoTimeTotalModulo",         false, 34, "", "Show a modulo of the current total world time.\nSee Generic configs for the divisor."),
-    TIME_HOURS              ("infoTimeHours",               false,  2, "", "Show the current World Time in Hours"),
-    TIME_WORLD_FORMATTED    ("infoWorldTimeFormatted",      false,  3, "", "Show the current world time formatted to days, hours, minutes");
+    TIME_WORLD              ("infoTimeWorld",               false,  2, "", "Show the current world time in ticks"),
+    TIME_WORLD_FORMATTED    ("infoWorldTimeFormatted",      false,  3, "", "Show the current world time formatted to days, hours, minutes"),
+    TIME_HOURS              ("infoTimeHours", false, 47, "", "World age in hours at 20 ticks per second");
 
     private final String name;
     private final String prettyName;
